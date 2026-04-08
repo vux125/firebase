@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">firebase</string>
+    <string name="not_logged_in">Not logged in</string>
+    <string name="logged_in_as">Logged in as: %1$s</string>
+</resources>
